@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\pacientereceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\pacientereceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\organo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\organo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\receptorscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\receptorscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\controllers\\asignacioniacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\controllers\\asignacioniacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|c:\\users\\camil\\onedrive\\desktop\\sigao\\sigao\\views\\ui_panelasignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44CC256D-86F1-4CE3-9EB4-391356F894B7}|SIGAO\\SIGAO.csproj|solutionrelative:sigao\\views\\ui_panelasignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Program.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Program.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Program.cs",
+              "RelativeToolTip": "SIGAO\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:02:28.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionDb.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\ConexionDb.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\ConexionDb.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\ConexionDb.cs",
+              "RelativeToolTip": "SIGAO\\Models\\ConexionDb.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:34:02.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Asignacion.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Asignacion.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\Asignacion.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Asignacion.cs",
+              "RelativeToolTip": "SIGAO\\Models\\Asignacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:05:17.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Organo.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Organo.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\Organo.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Organo.cs",
+              "RelativeToolTip": "SIGAO\\Models\\Organo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:04:51.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PacienteReceptor.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\PacienteReceptor.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\PacienteReceptor.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\PacienteReceptor.cs",
+              "RelativeToolTip": "SIGAO\\Models\\PacienteReceptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:08:23.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReceptorScore.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\ReceptorScore.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\ReceptorScore.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\ReceptorScore.cs",
+              "RelativeToolTip": "SIGAO\\Models\\ReceptorScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:04:21.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Models\\Enums.cs",
+              "RelativeToolTip": "SIGAO\\Models\\Enums.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:03:24.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AsignacionIAController.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Controllers\\AsignacionIAController.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Controllers\\AsignacionIAController.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Controllers\\AsignacionIAController.cs",
+              "RelativeToolTip": "SIGAO\\Controllers\\AsignacionIAController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:06:12.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UI_PanelAsignacion.cs",
+              "DocumentMoniker": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Views\\UI_PanelAsignacion.cs",
+              "RelativeDocumentMoniker": "SIGAO\\Views\\UI_PanelAsignacion.cs",
+              "ToolTip": "C:\\Users\\camil\\OneDrive\\Desktop\\SIGAO\\SIGAO\\Views\\UI_PanelAsignacion.cs",
+              "RelativeToolTip": "SIGAO\\Views\\UI_PanelAsignacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:07:15.509Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

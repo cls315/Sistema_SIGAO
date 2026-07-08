@@ -1,0 +1,59 @@
+CREATE DATABASE SIGAO;
+GO;
+
+USE SIGAO;
+
+CREATE TABLE Donantes (
+	idDonante UNIQUEIDENTIFIER PRIMARY KEY DEFAULT NEWID(),
+	grupoSanguineo VARCHAR(2) NOT NULL CHECK (grupoSanguineo IN ('A', 'B', 'AB', '0')),
+	factorRh VARCHAR(8) NOT NULL CHECK (factorRh IN ('POSITIVO', 'NEGATIVO')),
+	fechaRegistro DATETIME2 NOT NULL,
+	esApto BIT NOT NULL
+);
+
+CREATE TABLE Organos (
+	idOrgano UNIQUEIDENTIFIER PRIMARY KEY DEFAULT NEWID(),
+	idDonante UNIQUEIDENTIFIER NOT NULL,
+	tipoOrgano VARCHAR(15) NOT NULL CHECK (tipoOrgano IN ('RIÑON', 'HIGADO', 'PULMON', 'PANCREAS', 'INTESTINO')),
+	estadoViabilidad VARCHAR(15) NOT NULL CHECK (estadoViabilidad IN ('DISPONIBLE', 'EN_ASIGNACION', 'ASIGNADO', 'EN_TRANSITO', 'IMPLANTADO', 'DESCARTADO')),
+	inicioIsquemia DATETIME2 NOT NULL,
+	CONSTRAINT FK_Organos_Donantes FOREIGN KEY (idDonante) REFERENCES Donantes(idDonante) ON DELETE CASCADE
+);
+
+CREATE TABLE Asignaciones (
+	idAsignacion UNIQUEIDENTIFIER PRIMARY KEY DEFAULT NEWID(),
+	idOrgano UNIQUEIDENTIFIER NOT NULL,
+	timestampCalculo DATETIME2 NOT NULL,
+	estadoAsignacion VARCHAR(20) NOT NULL CHECK (estadoAsignacion IN ('PENDIENTE', 'NOTIFICADO', 'ACEPTADO', 'RECHAZADO', 'EXPIRADO_TIMEOUT')),
+	CONSTRAINT FK_Asignaciones_Organos FOREIGN KEY (idOrgano) REFERENCES Organos(idOrgano) ON DELETE CASCADE
+);
+
+CREATE TABLE PacientesReceptores (
+    idPaciente UNIQUEIDENTIFIER PRIMARY KEY DEFAULT NEWID(),
+    grupoSanguineo VARCHAR(2) NOT NULL CHECK (grupoSanguineo IN ('A', 'B', 'AB', 'O')),
+    factorRh VARCHAR(8) NOT NULL CHECK (factorRh IN ('POSITIVO', 'NEGATIVO')),
+    scoreUrgencia FLOAT NOT NULL,
+    fechaInscripcion DATETIME2 NOT NULL,
+    estadoPaciente VARCHAR(MAX) NULL
+);
+
+CREATE TABLE PerfilesHLA (
+    idPaciente UNIQUEIDENTIFIER PRIMARY KEY,
+    locusA VARCHAR(50) NOT NULL,
+    locusB VARCHAR(50) NOT NULL,
+    locusC VARCHAR(50) NOT NULL,
+    locusDR VARCHAR(50) NOT NULL,
+    locusDQ VARCHAR(50) NOT NULL,
+    CONSTRAINT FK_PerfilesHLA_Pacientes FOREIGN KEY (idPaciente) REFERENCES PacientesReceptores(idPaciente) ON DELETE CASCADE
+);
+
+CREATE TABLE LogsAuditoria (
+    idLog UNIQUEIDENTIFIER PRIMARY KEY DEFAULT NEWID(),
+    idAsignacion UNIQUEIDENTIFIER NOT NULL,
+    hashSHA256 CHAR(64) NOT NULL,
+    justificacionAlgoritmica VARCHAR(MAX) NOT NULL,
+    timestampEscritura DATETIME2 NOT NULL,
+    CONSTRAINT FK_LogsAuditoria_Asignaciones FOREIGN KEY (idAsignacion) REFERENCES Asignaciones(idAsignacion) ON DELETE CASCADE
+);
+
+SELECT * FROM PacientesReceptores;
